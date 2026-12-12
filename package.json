@@ -43,7 +43,7 @@
     "prisma-repl": "^1.4.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.1",
-    "recharts": "^3.7.0",
+    "recharts": "^3.11.3",
     "redis": "^6.4.0"
   },
   "devDependencies": {
