@@ -38,7 +38,7 @@
     "cypress-real-events": "^1.15.1",
     "date-fns": "^4.4.0",
     "immer": "^11.2.14",
-    "next": "16.4.6",
+    "next": "16.5.1",
     "nuqs": "^2.10.3",
     "prisma-repl": "^1.4.0",
     "react": "^19.3.0",
